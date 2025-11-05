@@ -1,0 +1,17 @@
+<%- include('templates/header', { titulo: 'editarContacto' }) %>
+
+    <form action="/editarContacto" method="post">
+        <input type="hidden" value="<%= contactoMongo._id %>" name="id">
+        <div class="mb-3">
+            <label for="nombre" class="form-label">Nombre</label>
+            <input type="text" class="form-control" id="nombre" name="nombre" placeholder="Tu nombre" required value="<%= contactoMongo.nombre %>">
+        </div>
+        <div class="mb-3">
+            <label for="edad" class="form-label">Edad</label>
+            <input type="number" class="form-control" id="edad" name="edad" placeholder="Tu edad" required value="<%= contactoMongo.edad     %>">
+        </div>
+        <button type="submit" class="btn btn-primary">Guardar cambios</button>
+    </form>
+
+
+    <%- include('templates/footer') %>

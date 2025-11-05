@@ -1,0 +1,17 @@
+<%- include('templates/header', { titulo: 'Contáctanos' }) %>
+
+    <h1>Contáctanos</h1>
+    <form action="/contactanos" method="post">
+        <div class="mb-3">
+            <label for="nombre" class="form-label">Nombre</label>
+            <input type="text" class="form-control" id="nombre" name="nombre" placeholder="Tu nombre" required>
+        </div>
+        <div class="mb-3">
+            <label for="edad" class="form-label">Edad</label>
+            <input type="number" class="form-control" id="edad" name="edad" placeholder="Tu edad" required>
+        </div>
+        <button type="submit" class="btn btn-primary">Enviar</button>
+    </form>
+
+
+    <%- include('templates/footer') %>
